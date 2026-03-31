@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="1" time="0.073" timestamp="2026-03-31T15:41:33.803472+03:00" hostname="MacBook-Air-Ksenia.local"><testcase classname="" name="tests.test_login" time="0.000"><error message="collection failure">ImportError while importing test module '/Users/kseniakuzina/RNV2/tests/test_login.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests/test_login.py:2: in &lt;module&gt;
+    from pages.login_page import LoginPage
+pages/login_page.py:1: in &lt;module&gt;
+    from base_page import BasePage
+E   ModuleNotFoundError: No module named 'base_page'</error></testcase></testsuite></testsuites>

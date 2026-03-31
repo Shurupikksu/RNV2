@@ -1,0 +1,16 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# PyCharm
+.idea/
+
+# Playwright
+playwright-report/
